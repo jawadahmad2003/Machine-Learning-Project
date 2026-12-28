@@ -14,5 +14,3 @@ logging.basicConfig(filename=LOG_FILE_PATH,
                     level=logging.INFO)
 
 
-if __name__ == "__main__":
-    logging.info("Logging setup complete. Log file created at: %s", LOG_FILE_PATH)

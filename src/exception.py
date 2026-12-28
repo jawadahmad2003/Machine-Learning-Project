@@ -22,11 +22,3 @@ class CustomException(Exception):
         return f"CustomException: {self.error_message}"
 
 
-if __name__ == "__main__":
-    try:
-        # Example usage that raises an exception
-        1 / 0
-    except Exception as e:
-        logging.exception("An error occurred")
-        custom_exception = CustomException(str(e), sys)
-        print(custom_exception)
